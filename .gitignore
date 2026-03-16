@@ -148,3 +148,6 @@ dist
 
 # Local Netlify folder
 .netlify
+
+# Localflare generated files
+.localflare/
